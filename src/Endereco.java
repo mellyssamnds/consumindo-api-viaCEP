@@ -1,9 +1,11 @@
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+import com.fasterxml.jackson.annotation.JsonProperty;
 
 @JsonIgnoreProperties(ignoreUnknown = true)
 public class Endereco {
     private String cep;
-    private String logradouro;
+    @JsonProperty("logradouro")
+    private String rua;
     private String bairro;
     private String cidade;
     private String uf;
@@ -17,12 +19,12 @@ public class Endereco {
         this.cep = cep;
     }
 
-    public String getLogradouro() {
-        return logradouro;
+    public String getRua() {
+        return rua;
     }
 
-    public void setLogradouro(String logradouro) {
-        this.logradouro = logradouro;
+    public void setRua(String rua) {
+        this.rua = rua;
     }
 
     public String getBairro() {
@@ -33,11 +35,11 @@ public class Endereco {
         this.bairro = bairro;
     }
 
-    public String getCidade() {
+    public String getLocalidade() {
         return cidade;
     }
 
-    public void setCidade(String localidade) {
+    public void setLocalidade(String localidade) {
         this.cidade = localidade;
     }
 
