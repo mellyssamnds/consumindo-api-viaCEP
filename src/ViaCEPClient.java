@@ -37,8 +37,6 @@ public class ViaCEPClient {
 
             }
 
-
-
             //System.out.println("status code: " + response.statusCode());
             //System.out.println("body: " + response.body());
 
